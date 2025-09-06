@@ -1,0 +1,145 @@
+[
+  {
+    "id": 1,
+    "name": "Lionel Messi",
+    "team": "Inter Miami",
+    "position": "Forward",
+    "stats": {
+      "games": 1040,
+      "goals": 821,
+      "assists": 360
+    }
+  },
+  {
+    "id": 2,
+    "name": "Cristiano Ronaldo",
+    "team": "Al-Nassr",
+    "position": "Forward",
+    "stats": {
+      "games": 1200,
+      "goals": 890,
+      "assists": 250
+    }
+  },
+  {
+    "id": 3,
+    "name": "Neymar Jr.",
+    "team": "Al-Hilal",
+    "position": "Forward",
+    "stats": {
+      "games": 630,
+      "goals": 400,
+      "assists": 240
+    }
+  },
+  {
+    "id": 4,
+    "name": "Kylian Mbappé",
+    "team": "Real Madrid",
+    "position": "Forward",
+    "stats": {
+      "games": 400,
+      "goals": 270,
+      "assists": 110
+    }
+  },
+  {
+    "id": 5,
+    "name": "Kevin De Bruyne",
+    "team": "Manchester City",
+    "position": "Midfielder",
+    "stats": {
+      "games": 650,
+      "goals": 170,
+      "assists": 270
+    }
+  },
+  {
+    "id": 6,
+    "name": "Luka Modrić",
+    "team": "Real Madrid",
+    "position": "Midfielder",
+    "stats": {
+      "games": 950,
+      "goals": 100,
+      "assists": 160
+    }
+  },
+  {
+    "id": 7,
+    "name": "Erling Haaland",
+    "team": "Manchester City",
+    "position": "Forward",
+    "stats": {
+      "games": 250,
+      "goals": 210,
+      "assists": 45
+    }
+  },
+  {
+    "id": 8,
+    "name": "Robert Lewandowski",
+    "team": "FC Barcelona",
+    "position": "Forward",
+    "stats": {
+      "games": 780,
+      "goals": 560,
+      "assists": 120
+    }
+  },
+  {
+    "id": 9,
+    "name": "Mohamed Salah",
+    "team": "Liverpool",
+    "position": "Forward",
+    "stats": {
+      "games": 600,
+      "goals": 300,
+      "assists": 160
+    }
+  },
+  {
+    "id": 10,
+    "name": "Virgil van Dijk",
+    "team": "Liverpool",
+    "position": "Defender",
+    "stats": {
+      "games": 550,
+      "goals": 50,
+      "assists": 20
+    }
+  },
+  {
+    "id": 11,
+    "name": "Karim Benzema",
+    "team": "Al-Ittihad",
+    "position": "Forward",
+    "stats": {
+      "games": 900,
+      "goals": 440,
+      "assists": 180
+    }
+  },
+  {
+    "id": 12,
+    "name": "Vinícius Júnior",
+    "team": "Real Madrid",
+    "position": "Forward",
+    "stats": {
+      "games": 300,
+      "goals": 90,
+      "assists": 70
+    }
+  },
+  {
+    "id": 13,
+    "name": "Harry Kane",
+    "team": "Bayern de Munique",
+    "position": "Forward",
+    "stats": {
+      "games": 630,
+      "goals": 400,
+      "assists": 90
+    }
+  }
+]

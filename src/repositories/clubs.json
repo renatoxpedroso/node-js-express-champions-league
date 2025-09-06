@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "Paris Saint-Germain",
+    "base": "Paris, França"
+  },
+  {
+    "id": 2,
+    "name": "Manchester United",
+    "base": "Manchester, Inglaterra"
+  },
+  {
+    "id": 3,
+    "name": "Real Madrid",
+    "base": "Madri, Espanha"
+  },
+  {
+    "id": 4,
+    "name": "FC Barcelona",
+    "base": "Barcelona, Espanha"
+  },
+  {
+    "id": 5,
+    "name": "Liverpool",
+    "base": "Liverpool, Inglaterra"
+  },
+  {
+    "id": 6,
+    "name": "Manchester City",
+    "base": "Manchester, Inglaterra"
+  },
+  {
+    "id": 7,
+    "name": "Bayern de Munique",
+    "base": "Munique, Alemanha"
+  },
+  {
+    "id": 8,
+    "name": "Juventus",
+    "base": "Turim, Itália"
+  },
+  {
+    "id": 9,
+    "name": "AC Milan",
+    "base": "Milão, Itália"
+  },
+  {
+    "id": 10,
+    "name": "Inter de Milão",
+    "base": "Milão, Itália"
+  },
+  {
+    "id": 11,
+    "name": "Grêmio",
+    "base": "Porto Alegre, Brasil - RS"
+  }
+]
